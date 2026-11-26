@@ -1,0 +1,1266 @@
+{
+ "rev": 3,
+ "pinHash": "3315273cdeda89f6ac54d5cefd729fa262e1bcc8653568608281d3becfe5520c",
+ "roster": [
+  {
+   "id": "p-moritz-fischer",
+   "num": "1",
+   "name": "Moritz Fischer",
+   "pos": [
+    "TW"
+   ],
+   "tw": true
+  },
+  {
+   "id": "p-axel-baum",
+   "num": "2",
+   "name": "Axel Baum",
+   "pos": [
+    "TW",
+    "LA"
+   ],
+   "tw": true
+  },
+  {
+   "id": "p-jonathan-goedicke",
+   "num": "3",
+   "name": "Jonathan Goedicke",
+   "pos": [
+    "RR",
+    "RM"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-jonas-fischer",
+   "num": "4",
+   "name": "Jonas Fischer",
+   "pos": [
+    "KL"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-kevin-gross",
+   "num": "7",
+   "name": "Kevin Groß",
+   "pos": [
+    "LA"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-moritz-buehler",
+   "num": "9",
+   "name": "Moritz Bühler",
+   "pos": [
+    "LA",
+    "RR"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-harald-reinhardt",
+   "num": "10",
+   "name": "Harald Reinhardt",
+   "pos": [
+    "RM",
+    "KL"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-hannes-berger",
+   "num": "14",
+   "name": "Hannes Berger",
+   "pos": [
+    "RL",
+    "RM"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-tim-hauser",
+   "num": "21",
+   "name": "Tim Hauser",
+   "pos": [
+    "KL"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-emanuel-pavlovic",
+   "num": "23",
+   "name": "Emanuel Pavlovic",
+   "pos": [
+    "RM",
+    "RR"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-roman-doellinger",
+   "num": "24",
+   "name": "Roman Döllinger",
+   "pos": [
+    "KL"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-patrick-hespeler",
+   "num": "27",
+   "name": "Patrick Hespeler",
+   "pos": [
+    "LA"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-danny-gross",
+   "num": "28",
+   "name": "Danny Groß",
+   "pos": [
+    "RR",
+    "RA"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-anton-schneider",
+   "num": "30",
+   "name": "Anton Schneider",
+   "pos": [
+    "LA"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-philipp-bussmann",
+   "num": "33",
+   "name": "Philipp Bussmann",
+   "pos": [
+    "TW"
+   ],
+   "tw": true
+  },
+  {
+   "id": "p-laurin-ehinger",
+   "num": "35",
+   "name": "Laurin Ehinger",
+   "pos": [
+    "RR",
+    "KL"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-thomas-sellner",
+   "num": "40",
+   "name": "Thomas Sellner",
+   "pos": [
+    "LA"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-carlo-hefner",
+   "num": "44",
+   "name": "Carlo Hefner",
+   "pos": [
+    "KL"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-martin-wiedmann",
+   "num": "48",
+   "name": "Martin Wiedmann",
+   "pos": [
+    "RA"
+   ],
+   "tw": false
+  },
+  {
+   "id": "p-karsten-obst",
+   "num": "66",
+   "name": "Karsten Obst",
+   "pos": [
+    "KL"
+   ],
+   "tw": false
+  }
+ ],
+ "lineup": {
+  "RM": "p-emanuel-pavlovic",
+  "RR": "p-laurin-ehinger",
+  "RA": "p-danny-gross"
+ },
+ "plays": [
+  {
+   "id": "beispiel",
+   "name": "Beispiel: Kreuzen mit Sperre",
+   "call": "Beispiel",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "fertig",
+   "key": [
+    "RL",
+    "RM",
+    "KL"
+   ],
+   "desc": "Beispielzug zum Ausprobieren aller Funktionen. Kann gelöscht werden, sobald eure echten Züge drin sind.",
+   "updated": "2026-11-26",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": [
+    {
+     "text": "RM passt auf RL. RL nimmt den Ball im Vorwärtslaufen an.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        5.4,
+        10.2
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RL",
+      "at": 0.15
+     }
+    },
+    {
+     "text": "RL zieht diagonal nach innen. RM kreuzt hinter RL nach links und bekommt den Ball zurück.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        8.2,
+        9.2
+       ],
+       "via": [
+        [
+         6.6,
+         9.6
+        ]
+       ]
+      },
+      {
+       "who": "RM",
+       "to": [
+        4.6,
+        10.6
+       ],
+       "via": [
+        [
+         8.6,
+         12.2
+        ],
+        [
+         6.4,
+         11.8
+        ]
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        8.2,
+        7.8
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RM",
+      "at": 0.7
+     }
+    },
+    {
+     "text": "KL sperrt den linken Halbverteidiger. RM bricht an der Sperre vorbei durch und wirft.",
+     "moves": [
+      {
+       "who": "KL",
+       "to": [
+        5.6,
+        6.9
+       ],
+       "via": [
+        [
+         7.8,
+         7.3
+        ]
+       ]
+      },
+      {
+       "who": "RM",
+       "to": [
+        6.6,
+        8.6
+       ],
+       "via": [
+        [
+         5.6,
+         9.4
+        ]
+       ]
+      }
+     ],
+     "screens": [
+      "KL"
+     ],
+     "shot": {
+      "by": "RM",
+      "at": 0.8
+     }
+    }
+   ],
+   "variants": [
+    {
+     "id": "vraus",
+     "label": "Halbverteidiger tritt raus",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Tritt der Halbverteidiger heraus, spielt RM sofort an den Kreis. KL dreht ab und wirft.",
+       "moves": [
+        {
+         "who": "D2",
+         "to": [
+          5.0,
+          8.6
+         ]
+        },
+        {
+         "who": "KL",
+         "to": [
+          6.6,
+          6.6
+         ],
+         "via": [
+          [
+           8.4,
+           7.0
+          ]
+         ]
+        }
+       ],
+       "pass": {
+        "to": "KL",
+        "at": 0.5
+       },
+       "shot": {
+        "by": "KL",
+        "at": 0.85
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "braeuti",
+   "name": "Bräuti",
+   "call": "Bräuti",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "leer",
+   "key": [],
+   "desc": "",
+   "updated": "2026-11-26",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": []
+  },
+  {
+   "id": "jugo",
+   "name": "Jugo",
+   "call": "Jugo",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "leer",
+   "key": [],
+   "desc": "",
+   "updated": "2026-11-26",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": []
+  },
+  {
+   "id": "huea",
+   "name": "Hüa",
+   "call": "Hüa",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "leer",
+   "key": [],
+   "desc": "",
+   "updated": "2026-11-26",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": []
+  },
+  {
+   "id": "eins",
+   "name": "Eins",
+   "call": "Eins",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "leer",
+   "key": [],
+   "desc": "",
+   "updated": "2026-11-26",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": []
+  },
+  {
+   "id": "zwei",
+   "name": "Zwei",
+   "call": "Zwei",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "leer",
+   "key": [],
+   "desc": "",
+   "updated": "2026-11-26",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": []
+  },
+  {
+   "id": "kreisel",
+   "name": "Kreisel",
+   "call": "Kreisel",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "fertig",
+   "key": [
+    "KL",
+    "RM",
+    "RR",
+    "RL"
+   ],
+   "desc": "Kreuzung zwischen Mittelmann und Kreisläufer, danach wandert der Kreisläufer im Bogen auf die andere Seite. Abschluss über den Rückraum, der mit Tempo auf die Mitte kommt, oder über den Kreis.",
+   "updated": "2026-11-26",
+   "start": {
+    "att": {
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "KL": [
+      6.5,
+      6.6
+     ]
+    },
+    "def": {
+     "D1": [
+      18.2,
+      3.0
+     ],
+     "D2": [
+      15.3,
+      6.1
+     ],
+     "D3": [
+      11.7,
+      6.7
+     ],
+     "D4": [
+      8.3,
+      6.7
+     ],
+     "D5": [
+      4.7,
+      6.1
+     ],
+     "D6": [
+      1.8,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": [
+    {
+     "text": "KL löst sich aus der Lücke zwischen 2 und 3 links und kommt RM entgegen. RM passt ihm den Ball und läuft in der Kreuzung selbst in die Lücke.",
+     "moves": [
+      {
+       "who": "RM",
+       "to": [
+        6.7,
+        7.1
+       ],
+       "via": [
+        [
+         8.6,
+         10.6
+        ]
+       ]
+      },
+      {
+       "who": "KL",
+       "to": [
+        8.4,
+        11.2
+       ],
+       "via": [
+        [
+         6.4,
+         8.8
+        ]
+       ]
+      }
+     ],
+     "pass": {
+      "to": "KL",
+      "at": 0.25
+     }
+    },
+    {
+     "text": "KL läuft mit dem Ball im hohen Bogen nach rechts Richtung Lücke zwischen 2 und 3 rechts – dabei prellt er – und passt vorher auf RR.",
+     "moves": [
+      {
+       "who": "KL",
+       "to": [
+        13.1,
+        9.3
+       ],
+       "via": [
+        [
+         10.0,
+         12.4
+        ],
+        [
+         11.8,
+         11.4
+        ]
+       ]
+      },
+      {
+       "who": "RR",
+       "to": [
+        15.1,
+        10.6
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        12.1,
+        7.4
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RR",
+      "at": 0.8
+     }
+    },
+    {
+     "text": "RR passt auf RL, der im Bogen von seiner Position mit Vollgas auf die Mitte kommt. RM wartet kurz und zieht sich dann diagonal auf die Position Rückraum links zurück, KL setzt sich in die Lücke zwischen 2 und 3 rechts.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        9.4,
+        9.4
+       ],
+       "via": [
+        [
+         5.0,
+         12.6
+        ],
+        [
+         7.2,
+         11.2
+        ]
+       ]
+      },
+      {
+       "who": "RM",
+       "to": [
+        4.8,
+        11.6
+       ],
+       "wait": 0.25
+      },
+      {
+       "who": "KL",
+       "to": [
+        13.5,
+        6.6
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        11.4,
+        7.4
+       ]
+      },
+      {
+       "who": "D4",
+       "to": [
+        8.7,
+        7.7
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RL",
+      "at": 0.55
+     }
+    },
+    {
+     "text": "RL zieht durch und wirft – wenn die Abwehr ihm die Lücke lässt.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        9.6,
+        8.4
+       ]
+      }
+     ],
+     "shot": {
+      "by": "RL",
+      "at": 0.6
+     }
+    }
+   ],
+   "variants": [
+    {
+     "id": "vkreis",
+     "label": "Abwehr tritt raus: Pass an den Kreis",
+     "from": 3,
+     "steps": [
+      {
+       "text": "Treten die Innenblöcke auf RL heraus, passt er an den Kreis zu KL in der Lücke zwischen 2 und 3 rechts. KL wirft.",
+       "moves": [
+        {
+         "who": "RL",
+         "to": [
+          9.6,
+          8.9
+         ]
+        },
+        {
+         "who": "D3",
+         "to": [
+          10.6,
+          8.3
+         ]
+        },
+        {
+         "who": "D4",
+         "to": [
+          9.0,
+          8.4
+         ]
+        }
+       ],
+       "pass": {
+        "to": "KL",
+        "at": 0.3
+       },
+       "shot": {
+        "by": "KL",
+        "at": 0.78
+       }
+      }
+     ]
+    },
+    {
+     "id": "vzweikreis",
+     "label": "RM bleibt als zweiter Kreis",
+     "from": 1,
+     "steps": [
+      {
+       "text": "KL läuft mit dem Ball im hohen Bogen nach rechts – dabei prellt er – und passt vorher auf RR. RM bleibt als zweiter Kreisläufer in der Lücke zwischen 2 und 3 links.",
+       "moves": [
+        {
+         "who": "KL",
+         "to": [
+          13.1,
+          9.3
+         ],
+         "via": [
+          [
+           10.0,
+           12.4
+          ],
+          [
+           11.8,
+           11.4
+          ]
+         ]
+        },
+        {
+         "who": "RR",
+         "to": [
+          15.1,
+          10.6
+         ]
+        },
+        {
+         "who": "D3",
+         "to": [
+          12.1,
+          7.4
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RR",
+        "at": 0.8
+       }
+      },
+      {
+       "text": "RR passt auf RL, der im Bogen mit Vollgas auf die Mitte kommt. Jetzt stehen zwei Kreisläufer: KL rechts, RM links.",
+       "moves": [
+        {
+         "who": "RL",
+         "to": [
+          9.4,
+          9.4
+         ],
+         "via": [
+          [
+           5.0,
+           12.6
+          ],
+          [
+           7.2,
+           11.2
+          ]
+         ]
+        },
+        {
+         "who": "KL",
+         "to": [
+          13.5,
+          6.6
+         ]
+        },
+        {
+         "who": "D3",
+         "to": [
+          11.4,
+          7.4
+         ]
+        },
+        {
+         "who": "D4",
+         "to": [
+          8.7,
+          7.7
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RL",
+        "at": 0.55
+       }
+      },
+      {
+       "text": "RL wirft – oder passt an einen der beiden Kreisläufer, je nachdem, was die Abwehr macht.",
+       "moves": [
+        {
+         "who": "RL",
+         "to": [
+          9.6,
+          8.4
+         ]
+        }
+       ],
+       "shot": {
+        "by": "RL",
+        "at": 0.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "schorsch",
+   "name": "Schorsch",
+   "call": "Schorsch",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "leer",
+   "key": [],
+   "desc": "",
+   "updated": "2026-11-26",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": []
+  },
+  {
+   "id": "schnelle-mitte",
+   "name": "Schnelle Mitte",
+   "call": "Schnelle Mitte",
+   "situation": "schnelle-mitte",
+   "defense": "6:0",
+   "field": "full",
+   "status": "leer",
+   "key": [],
+   "desc": "",
+   "updated": "2026-11-26",
+   "start": {
+    "att": {
+     "LA": [
+      2.2,
+      21.6
+     ],
+     "RL": [
+      5.6,
+      23.6
+     ],
+     "RM": [
+      10,
+      20.7
+     ],
+     "RR": [
+      14.4,
+      23.6
+     ],
+     "RA": [
+      17.8,
+      21.6
+     ],
+     "KL": [
+      8,
+      22.2
+     ]
+    },
+    "def": {
+     "D1": [
+      3,
+      14
+     ],
+     "D2": [
+      6,
+      16.5
+     ],
+     "D3": [
+      9,
+      12
+     ],
+     "D4": [
+      12,
+      15
+     ],
+     "D5": [
+      15,
+      13
+     ],
+     "D6": [
+      17,
+      17
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": []
+  }
+ ],
+ "published": "2026-11-26T15:27:58.714Z"
+}
