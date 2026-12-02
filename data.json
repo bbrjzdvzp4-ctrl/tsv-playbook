@@ -410,7 +410,8 @@
       }
      ]
     }
-   ]
+   ],
+   "origin": "eigen"
   },
   {
    "id": "braeuti",
@@ -478,7 +479,8 @@
     },
     "ball": "RM"
    },
-   "steps": []
+   "steps": [],
+   "origin": "eigen"
   },
   {
    "id": "jugo",
@@ -546,7 +548,8 @@
     },
     "ball": "RM"
    },
-   "steps": []
+   "steps": [],
+   "origin": "eigen"
   },
   {
    "id": "huea",
@@ -614,7 +617,8 @@
     },
     "ball": "RM"
    },
-   "steps": []
+   "steps": [],
+   "origin": "eigen"
   },
   {
    "id": "eins",
@@ -682,7 +686,8 @@
     },
     "ball": "RM"
    },
-   "steps": []
+   "steps": [],
+   "origin": "eigen"
   },
   {
    "id": "zwei",
@@ -750,7 +755,8 @@
     },
     "ball": "RM"
    },
-   "steps": []
+   "steps": [],
+   "origin": "eigen"
   },
   {
    "id": "kreisel",
@@ -1123,7 +1129,8 @@
       }
      ]
     }
-   ]
+   ],
+   "origin": "eigen"
   },
   {
    "id": "schorsch",
@@ -1191,7 +1198,8 @@
     },
     "ball": "RM"
    },
-   "steps": []
+   "steps": [],
+   "origin": "eigen"
   },
   {
    "id": "schnelle-mitte",
@@ -1259,7 +1267,790 @@
     },
     "ball": "RM"
    },
-   "steps": []
+   "steps": [],
+   "origin": "eigen"
+  },
+  {
+   "id": "kiel-vier-rueckraum",
+   "name": "Vier Rückraum",
+   "call": "Kiel",
+   "source": "THW Kiel",
+   "origin": "fremd",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "fertig",
+   "key": [
+    "KL",
+    "RM",
+    "RL"
+   ],
+   "updated": "2026-12-02",
+   "desc": "Im Stil des THW Kiel: Der Kreisläufer rückt in den Rückraum auf, vier Rückraumspieler stoßen nacheinander in die Lücken einer 6:0-Abwehr. Abschlüsse: Rückraum links, Linksaußen oder über rechts.",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": [
+    {
+     "text": "KL löst sich vom Kreis und rückt als vierter Rückraumspieler zwischen RL und RM auf. Die Abwehr hat am Kreis niemanden mehr zu binden.",
+     "moves": [
+      {
+       "who": "KL",
+       "to": [
+        7.2,
+        11.2
+       ],
+       "via": [
+        [
+         8.6,
+         9.2
+        ]
+       ]
+      },
+      {
+       "who": "RL",
+       "to": [
+        4.0,
+        11.0
+       ]
+      },
+      {
+       "who": "RM",
+       "to": [
+        11.4,
+        12.4
+       ]
+      }
+     ]
+    },
+    {
+     "text": "RM passt auf KL, der sofort in die Lücke zwischen 2 und 3 links stößt. Der Innenblock muss heraustreten.",
+     "moves": [
+      {
+       "who": "KL",
+       "to": [
+        7.0,
+        9.0
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        7.6,
+        8.2
+       ]
+      }
+     ],
+     "pass": {
+      "to": "KL",
+      "at": 0.2
+     }
+    },
+    {
+     "text": "KL passt auf RL, der in die Lücke zwischen 1 und 2 links stößt und aus dem Rückraum wirft.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        3.8,
+        8.4
+       ],
+       "via": [
+        [
+         4.2,
+         9.8
+        ]
+       ]
+      },
+      {
+       "who": "D2",
+       "to": [
+        4.6,
+        7.2
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RL",
+      "at": 0.3
+     },
+     "shot": {
+      "by": "RL",
+      "at": 0.85
+     }
+    }
+   ],
+   "variants": [
+    {
+     "id": "vkla",
+     "label": "Halb tritt raus: Pass auf LA",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Tritt der Halbverteidiger auf RL heraus, bekommt RL den Ball von KL und zieht ihn weiter auf sich.",
+       "moves": [
+        {
+         "who": "RL",
+         "to": [
+          4.2,
+          8.8
+         ],
+         "via": [
+          [
+           4.4,
+           10
+          ]
+         ]
+        },
+        {
+         "who": "D2",
+         "to": [
+          4.4,
+          7.6
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RL",
+        "at": 0.25
+       }
+      },
+      {
+       "text": "RL passt auf LA, der von außen wirft.",
+       "moves": [
+        {
+         "who": "LA",
+         "to": [
+          1.6,
+          3.8
+         ]
+        }
+       ],
+       "pass": {
+        "to": "LA",
+        "at": 0.25
+       },
+       "shot": {
+        "by": "LA",
+        "at": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "id": "vklr",
+     "label": "Weiter über rechts",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Der Innenblock bleibt drin: KL passt zurück auf RM, der in die Lücke zwischen 3 und 3 stößt.",
+       "moves": [
+        {
+         "who": "RM",
+         "to": [
+          10.4,
+          9.6
+         ]
+        },
+        {
+         "who": "D4",
+         "to": [
+          11.0,
+          8.0
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RM",
+        "at": 0.3
+       }
+      },
+      {
+       "text": "RM passt auf RR, der in die Lücke zwischen 2 und 3 rechts stößt und wirft.",
+       "moves": [
+        {
+         "who": "RR",
+         "to": [
+          14.0,
+          8.8
+         ],
+         "via": [
+          [
+           14.8,
+           10.2
+          ]
+         ]
+        },
+        {
+         "who": "D5",
+         "to": [
+          14.8,
+          7.4
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RR",
+        "at": 0.2
+       },
+       "shot": {
+        "by": "RR",
+        "at": 0.85
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fuechse-pick-roll",
+   "name": "Pick & Roll",
+   "call": "Füchse",
+   "source": "Füchse Berlin",
+   "origin": "fremd",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "fertig",
+   "key": [
+    "RL",
+    "KL",
+    "RR"
+   ],
+   "updated": "2026-12-02",
+   "desc": "Im Stil der Füchse Berlin: Sperre des Kreisläufers für den Rückraum, danach abrollen (Pick & Roll). Abschlüsse: Kreis, Rückraum links oder der Rückraum rechts, der aus dem Rücken der Abwehr mit Tempo in die Lücke zieht.",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": [
+    {
+     "text": "RM passt auf RL. KL läuft heraus und stellt die Sperre gegen den Halbverteidiger (2 links).",
+     "moves": [
+      {
+       "who": "KL",
+       "to": [
+        5.6,
+        7.4
+       ],
+       "via": [
+        [
+         7.6,
+         7.8
+        ]
+       ]
+      }
+     ],
+     "screens": [
+      "KL"
+     ],
+     "pass": {
+      "to": "RL",
+      "at": 0.15
+     }
+    },
+    {
+     "text": "RL zieht mit Ball eng an der Sperre vorbei nach innen (Pick). KL dreht ab und rollt Richtung Tor (Roll).",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        7.4,
+        9.0
+       ],
+       "via": [
+        [
+         5.8,
+         9.8
+        ]
+       ]
+      },
+      {
+       "who": "KL",
+       "to": [
+        6.6,
+        6.5
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        7.8,
+        7.9
+       ]
+      },
+      {
+       "who": "D2",
+       "to": [
+        4.9,
+        6.7
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Der Innenblock geht auf RL – RL passt an den Kreis zu KL, der wirft.",
+     "moves": [
+      {
+       "who": "D2",
+       "to": [
+        5.8,
+        6.9
+       ]
+      }
+     ],
+     "pass": {
+      "to": "KL",
+      "at": 0.3
+     },
+     "shot": {
+      "by": "KL",
+      "at": 0.8
+     }
+    }
+   ],
+   "variants": [
+    {
+     "id": "vfrl",
+     "label": "Abwehr übergibt: RL wirft",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Bleibt der Innenblock am Kreis, stößt RL in die freie Lücke und wirft selbst.",
+       "moves": [
+        {
+         "who": "RL",
+         "to": [
+          7.6,
+          8.3
+         ]
+        },
+        {
+         "who": "D3",
+         "to": [
+          7.4,
+          7.2
+         ]
+        }
+       ],
+       "shot": {
+        "by": "RL",
+        "at": 0.6
+       }
+      }
+     ]
+    },
+    {
+     "id": "vfrr",
+     "label": "RR aus dem Rücken der Abwehr",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Alles schaut auf RL und KL: RR startet aus dem Rücken der Abwehr mit vollem Tempo in die Lücke zwischen 3 und 3, RL passt, RR wirft.",
+       "moves": [
+        {
+         "who": "RR",
+         "to": [
+          10.8,
+          8.4
+         ],
+         "via": [
+          [
+           13.8,
+           9.8
+          ]
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RR",
+        "at": 0.5
+       },
+       "shot": {
+        "by": "RR",
+        "at": 0.88
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flensburg-einlaeufer",
+   "name": "Einläufer Außen",
+   "call": "Flensburg",
+   "source": "SG Flensburg-Handewitt",
+   "origin": "fremd",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "fertig",
+   "key": [
+    "LA",
+    "RL",
+    "RM",
+    "RR"
+   ],
+   "updated": "2026-12-02",
+   "desc": "Im Stil der SG Flensburg-Handewitt: Der Linksaußen läuft ein und wird zweiter Kreisläufer. Mit zwei Kreisläufern auf einer Seite verlagert der Rückraum schnell auf die andere Seite. Abschlüsse: Rückraum rechts, Kreis oder Rechtsaußen.",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": [
+    {
+     "text": "LA läuft hinter der Abwehr ein und wird zweiter Kreisläufer zwischen 2 und 3 links. RM passt dabei auf RL.",
+     "moves": [
+      {
+       "who": "LA",
+       "to": [
+        6.2,
+        6.7
+       ],
+       "via": [
+        [
+         3.2,
+         5.8
+        ]
+       ]
+      },
+      {
+       "who": "D1",
+       "to": [
+        2.8,
+        4.4
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RL",
+      "at": 0.4
+     }
+    },
+    {
+     "text": "RL zieht an und bindet den Halbverteidiger, dann passt er schnell zurück auf RM.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        5.4,
+        9.8
+       ]
+      },
+      {
+       "who": "D2",
+       "to": [
+        5.0,
+        7.4
+       ]
+      },
+      {
+       "who": "RM",
+       "to": [
+        10.4,
+        12.4
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RM",
+      "at": 0.6
+     }
+    },
+    {
+     "text": "RM verlagert auf RR. Die Abwehr ist links mit zwei Kreisläufern gebunden – RR stößt in die Lücke zwischen 2 und 3 rechts und wirft.",
+     "moves": [
+      {
+       "who": "RR",
+       "to": [
+        13.6,
+        8.8
+       ],
+       "via": [
+        [
+         14.6,
+         10.2
+        ]
+       ]
+      },
+      {
+       "who": "D5",
+       "to": [
+        14.6,
+        7.4
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RR",
+      "at": 0.2
+     },
+     "shot": {
+      "by": "RR",
+      "at": 0.85
+     }
+    }
+   ],
+   "variants": [
+    {
+     "id": "vflkl",
+     "label": "Pass an den Kreis",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Schieben die Innenblöcke nach links, passt RM in die Mitte zu KL, der wirft.",
+       "moves": [
+        {
+         "who": "KL",
+         "to": [
+          9.8,
+          6.6
+         ]
+        },
+        {
+         "who": "D3",
+         "to": [
+          7.4,
+          7.2
+         ]
+        },
+        {
+         "who": "D4",
+         "to": [
+          11.4,
+          7.6
+         ]
+        }
+       ],
+       "pass": {
+        "to": "KL",
+        "at": 0.35
+       },
+       "shot": {
+        "by": "KL",
+        "at": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "id": "vflra",
+     "label": "Weiter auf Rechtsaußen",
+     "from": 2,
+     "steps": [
+      {
+       "text": "RM verlagert auf RR, der stößt und den Außenverteidiger auf sich zieht.",
+       "moves": [
+        {
+         "who": "RR",
+         "to": [
+          14.2,
+          9.2
+         ],
+         "via": [
+          [
+           14.8,
+           10.4
+          ]
+         ]
+        },
+        {
+         "who": "D5",
+         "to": [
+          14.6,
+          7.8
+         ]
+        },
+        {
+         "who": "D6",
+         "to": [
+          17.0,
+          4.6
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RR",
+        "at": 0.2
+       }
+      },
+      {
+       "text": "RR passt auf RA, der von außen wirft.",
+       "moves": [
+        {
+         "who": "RA",
+         "to": [
+          18.4,
+          3.0
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RA",
+        "at": 0.25
+       },
+       "shot": {
+        "by": "RA",
+        "at": 0.8
+       }
+      }
+     ]
+    }
+   ]
   }
  ],
  "published": "2026-11-26T15:27:58.714Z"
