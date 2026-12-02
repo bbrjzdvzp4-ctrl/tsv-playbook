@@ -2051,6 +2051,863 @@
      ]
     }
    ]
+  },
+  {
+   "origin": "fremd",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "fertig",
+   "updated": "2026-12-02",
+   "id": "island-durchbruch-mitte",
+   "name": "Durchbruch Mitte",
+   "call": "Island",
+   "source": "Island (Nationalteam)",
+   "key": [
+    "RM",
+    "KL",
+    "RL"
+   ],
+   "desc": "Im Stil Islands bei der EURO 2026: nah ans Tor statt Fernwürfe. Der Spielmacher bricht zwischen den Innenblöcken durch und legt kurz an den Kreis ab. Abschlüsse: Kreis, Spielmacher selbst oder Rückraum links.",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RL"
+   },
+   "steps": [
+    {
+     "text": "RL passt auf RM. RM nimmt Tempo auf und bricht zwischen den beiden Innenblöcken (3 und 3) durch – dabei prellt er.",
+     "moves": [
+      {
+       "who": "RM",
+       "to": [
+        10.2,
+        9.4
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        9.0,
+        7.9
+       ]
+      },
+      {
+       "who": "D4",
+       "to": [
+        11.1,
+        7.9
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RM",
+      "at": 0.15
+     }
+    },
+    {
+     "text": "Beide Innenblöcke schließen auf RM – er legt kurz an den Kreis zu KL ab. KL wirft aus 6 Metern.",
+     "moves": [
+      {
+       "who": "KL",
+       "to": [
+        8.7,
+        6.4
+       ]
+      }
+     ],
+     "pass": {
+      "to": "KL",
+      "at": 0.3
+     },
+     "shot": {
+      "by": "KL",
+      "at": 0.8
+     }
+    }
+   ],
+   "variants": [
+    {
+     "id": "visrm",
+     "label": "Innenblöcke bleiben: RM wirft",
+     "from": 1,
+     "steps": [
+      {
+       "text": "Bleiben die Innenblöcke am Kreis, zieht RM durch und wirft selbst aus 7 Metern.",
+       "moves": [
+        {
+         "who": "RM",
+         "to": [
+          10.1,
+          8.5
+         ]
+        }
+       ],
+       "shot": {
+        "by": "RM",
+        "at": 0.6
+       }
+      }
+     ]
+    },
+    {
+     "id": "visrl",
+     "label": "Halb hilft aus: Pass auf RL",
+     "from": 1,
+     "steps": [
+      {
+       "text": "Hilft der Halbverteidiger (2 links) in der Mitte aus, läuft RL in die frei werdende Lücke und bekommt den Ball. RL wirft.",
+       "moves": [
+        {
+         "who": "D2",
+         "to": [
+          7.4,
+          7.6
+         ]
+        },
+        {
+         "who": "RL",
+         "to": [
+          5.6,
+          8.4
+         ],
+         "via": [
+          [
+           4.8,
+           9.8
+          ]
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RL",
+        "at": 0.45
+       },
+       "shot": {
+        "by": "RL",
+        "at": 0.88
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "origin": "fremd",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "fertig",
+   "updated": "2026-12-02",
+   "id": "island-aussen-durchbruch",
+   "name": "Außen-Durchbruch",
+   "call": "Island 2",
+   "source": "Island (Nationalteam)",
+   "key": [
+    "RA",
+    "KL",
+    "RR"
+   ],
+   "desc": "Im Stil Islands bei der EURO 2026: Abschluss aus kurzer Distanz. Der Außen bricht mit Hilfe einer Sperre des Kreisläufers nach innen durch statt vom Flügel zu werfen. Abschlüsse: Außen von innen, Kreis oder Rückraum rechts.",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": [
+    {
+     "text": "RM passt auf RR. KL wandert nach rechts und stellt sich als Sperre neben den Halbverteidiger (2 rechts).",
+     "moves": [
+      {
+       "who": "RR",
+       "to": [
+        14.6,
+        10.6
+       ]
+      },
+      {
+       "who": "KL",
+       "to": [
+        14.4,
+        6.6
+       ],
+       "via": [
+        [
+         12.6,
+         7.2
+        ]
+       ]
+      }
+     ],
+     "screens": [
+      "KL"
+     ],
+     "pass": {
+      "to": "RR",
+      "at": 0.2
+     }
+    },
+    {
+     "text": "RR passt auf RA. RA startet sofort nach innen und bricht zwischen 1 und 2 rechts durch – die Sperre von KL hält den Halbverteidiger fest. RA wirft aus kurzer Distanz.",
+     "moves": [
+      {
+       "who": "RA",
+       "to": [
+        16.4,
+        5.0
+       ],
+       "via": [
+        [
+         18.0,
+         3.6
+        ]
+       ]
+      },
+      {
+       "who": "D6",
+       "to": [
+        17.6,
+        3.8
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RA",
+      "at": 0.2
+     },
+     "shot": {
+      "by": "RA",
+      "at": 0.85
+     }
+    }
+   ],
+   "variants": [
+    {
+     "id": "visra",
+     "label": "Halb löst die Sperre: Pass an den Kreis",
+     "from": 1,
+     "steps": [
+      {
+       "text": "RR passt auf RA, der nach innen zieht. Der Halbverteidiger löst sich von der Sperre und geht auf RA.",
+       "moves": [
+        {
+         "who": "RA",
+         "to": [
+          16.8,
+          4.6
+         ],
+         "via": [
+          [
+           18.0,
+           3.6
+          ]
+         ]
+        },
+        {
+         "who": "D5",
+         "to": [
+          15.9,
+          5.0
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RA",
+        "at": 0.2
+       }
+      },
+      {
+       "text": "RA passt an den Kreis zu KL, der zum Tor abdreht und wirft.",
+       "moves": [
+        {
+         "who": "KL",
+         "to": [
+          13.4,
+          6.3
+         ]
+        }
+       ],
+       "pass": {
+        "to": "KL",
+        "at": 0.3
+       },
+       "shot": {
+        "by": "KL",
+        "at": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "id": "visrr",
+     "label": "Außen abgedeckt: RR wirft",
+     "from": 1,
+     "steps": [
+      {
+       "text": "Bleibt der Außenverteidiger bei RA, stößt RR selbst in die Lücke zwischen 2 und 3 rechts und wirft.",
+       "moves": [
+        {
+         "who": "RR",
+         "to": [
+          13.2,
+          8.8
+         ],
+         "via": [
+          [
+           14.2,
+           9.8
+          ]
+         ]
+        },
+        {
+         "who": "D4",
+         "to": [
+          12.0,
+          7.6
+         ]
+        }
+       ],
+       "shot": {
+        "by": "RR",
+        "at": 0.85
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "origin": "fremd",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "fertig",
+   "updated": "2026-12-02",
+   "id": "daenemark-doppelpass",
+   "name": "Doppelpass-Achse",
+   "call": "Dänemark",
+   "source": "Dänemark (Nationalteam)",
+   "key": [
+    "RL",
+    "RM",
+    "RR"
+   ],
+   "desc": "Im Stil Dänemarks, Europameister 2026: Der Angriff läuft über zwei Rückraumspieler (Pytlick links, Gidsel rechts). Doppelpass (Give & Go) mit dem Mittelmann, der den Ball direkt in den Lauf zurückspielt. Abschlüsse: Rückraum links, Rückraum rechts oder Kreis.",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": [
+    {
+     "text": "RM passt auf RL. RL zieht kurz an und bindet den Halbverteidiger.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        5.2,
+        10.2
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RL",
+      "at": 0.15
+     }
+    },
+    {
+     "text": "RL passt zurück auf RM und startet sofort in die Lücke zwischen 2 und 3 links (Give & Go).",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        6.6,
+        8.6
+       ],
+       "via": [
+        [
+         5.8,
+         9.6
+        ]
+       ],
+       "wait": 0.15
+      },
+      {
+       "who": "D3",
+       "to": [
+        8.6,
+        7.6
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RM",
+      "at": 0.15
+     }
+    },
+    {
+     "text": "RM spielt den Ball direkt zurück in den Lauf – RL wirft aus 7 bis 8 Metern.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        6.9,
+        8.0
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RL",
+      "at": 0.15
+     },
+     "shot": {
+      "by": "RL",
+      "at": 0.7
+     }
+    }
+   ],
+   "variants": [
+    {
+     "id": "vderr",
+     "label": "Innenblock tritt raus: Achse zu RR",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Tritt der Innenblock auf RL heraus, passt RM stattdessen auf RR, der aus dem Rückraum in die Mitte zieht und wirft.",
+       "moves": [
+        {
+         "who": "RR",
+         "to": [
+          12.4,
+          9.0
+         ],
+         "via": [
+          [
+           14.2,
+           10.4
+          ]
+         ]
+        },
+        {
+         "who": "D3",
+         "to": [
+          7.6,
+          8.0
+         ]
+        },
+        {
+         "who": "D4",
+         "to": [
+          11.9,
+          7.6
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RR",
+        "at": 0.3
+       },
+       "shot": {
+        "by": "RR",
+        "at": 0.85
+       }
+      }
+     ]
+    },
+    {
+     "id": "vdekl",
+     "label": "Kreis frei: Pass an KL",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Konzentriert sich die Abwehr auf RL, passt RM an den Kreis. KL dreht ab und wirft.",
+       "moves": [
+        {
+         "who": "KL",
+         "to": [
+          9.2,
+          6.5
+         ]
+        },
+        {
+         "who": "D3",
+         "to": [
+          7.6,
+          7.8
+         ]
+        }
+       ],
+       "pass": {
+        "to": "KL",
+        "at": 0.35
+       },
+       "shot": {
+        "by": "KL",
+        "at": 0.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "origin": "fremd",
+   "situation": "positionsangriff",
+   "defense": "6:0",
+   "field": "half",
+   "status": "fertig",
+   "updated": "2026-12-02",
+   "id": "deutschland-kreisanspiel",
+   "name": "Kreisanspiel unter Druck",
+   "call": "Deutschland",
+   "source": "Deutschland (Nationalteam)",
+   "key": [
+    "RL",
+    "KL",
+    "LA"
+   ],
+   "desc": "Im Stil Deutschlands, Vize-Europameister 2026: Der Rückraum links stößt, der Kreisläufer arbeitet im Rücken des Innenblocks und fängt den Bodenpass unter Druck. Abschlüsse: Kreis (oder Siebenmeter), Rückraum links oder Linksaußen.",
+   "start": {
+    "att": {
+     "LA": [
+      1.3,
+      1.6
+     ],
+     "RL": [
+      4.6,
+      11.4
+     ],
+     "RM": [
+      10,
+      13.2
+     ],
+     "RR": [
+      15.4,
+      11.4
+     ],
+     "RA": [
+      18.7,
+      1.6
+     ],
+     "KL": [
+      10,
+      7.5
+     ]
+    },
+    "def": {
+     "D1": [
+      1.8,
+      3.0
+     ],
+     "D2": [
+      4.7,
+      6.1
+     ],
+     "D3": [
+      8.3,
+      6.7
+     ],
+     "D4": [
+      11.7,
+      6.7
+     ],
+     "D5": [
+      15.3,
+      6.1
+     ],
+     "D6": [
+      18.2,
+      3.0
+     ]
+    },
+    "ball": "RM"
+   },
+   "steps": [
+    {
+     "text": "RM passt auf RL. KL dreht sich in den Rücken des Innenblocks (3 links).",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        5.0,
+        10.6
+       ]
+      },
+      {
+       "who": "KL",
+       "to": [
+        8.0,
+        6.4
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RL",
+      "at": 0.2
+     }
+    },
+    {
+     "text": "RL stößt in die Lücke zwischen 2 und 3 links und zieht den Innenblock heraus. KL bleibt in seinem Rücken.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        6.4,
+        8.8
+       ],
+       "via": [
+        [
+         5.6,
+         10.0
+        ]
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        7.2,
+        7.8
+       ]
+      },
+      {
+       "who": "KL",
+       "to": [
+        7.6,
+        6.5
+       ]
+      }
+     ]
+    },
+    {
+     "text": "RL spielt den Bodenpass an den Kreis. KL fängt unter Druck und wirft – oder holt den Siebenmeter heraus.",
+     "moves": [
+      {
+       "who": "KL",
+       "to": [
+        7.8,
+        6.3
+       ]
+      }
+     ],
+     "pass": {
+      "to": "KL",
+      "at": 0.3
+     },
+     "shot": {
+      "by": "KL",
+      "at": 0.8
+     }
+    }
+   ],
+   "variants": [
+    {
+     "id": "vgerl",
+     "label": "Innenblock bleibt: RL wirft",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Bleibt der Innenblock am Kreis, wirft RL selbst aus der Lücke.",
+       "moves": [
+        {
+         "who": "RL",
+         "to": [
+          6.6,
+          8.2
+         ]
+        }
+       ],
+       "shot": {
+        "by": "RL",
+        "at": 0.55
+       }
+      }
+     ]
+    },
+    {
+     "id": "vgela",
+     "label": "Halb hilft aus: Pass auf LA",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Kommt der Halbverteidiger (2 links) zum Helfen, passt RL auf LA. LA wirft von außen.",
+       "moves": [
+        {
+         "who": "D2",
+         "to": [
+          5.8,
+          7.4
+         ]
+        },
+        {
+         "who": "LA",
+         "to": [
+          1.8,
+          4.0
+         ]
+        }
+       ],
+       "pass": {
+        "to": "LA",
+        "at": 0.35
+       },
+       "shot": {
+        "by": "LA",
+        "at": 0.85
+       }
+      }
+     ]
+    }
+   ]
   }
  ],
  "published": "2026-11-26T15:27:58.714Z"
