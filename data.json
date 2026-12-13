@@ -414,85 +414,20 @@
    "origin": "eigen"
   },
   {
-   "id": "braeuti",
-   "name": "Bräuti",
-   "call": "Bräuti",
-   "situation": "positionsangriff",
-   "defense": "6:0",
-   "field": "half",
-   "status": "leer",
-   "key": [],
-   "desc": "",
-   "updated": "2026-11-26",
-   "start": {
-    "att": {
-     "LA": [
-      1.3,
-      1.6
-     ],
-     "RL": [
-      4.6,
-      11.4
-     ],
-     "RM": [
-      10,
-      13.2
-     ],
-     "RR": [
-      15.4,
-      11.4
-     ],
-     "RA": [
-      18.7,
-      1.6
-     ],
-     "KL": [
-      10,
-      7.5
-     ]
-    },
-    "def": {
-     "D1": [
-      1.8,
-      3.0
-     ],
-     "D2": [
-      4.7,
-      6.1
-     ],
-     "D3": [
-      8.3,
-      6.7
-     ],
-     "D4": [
-      11.7,
-      6.7
-     ],
-     "D5": [
-      15.3,
-      6.1
-     ],
-     "D6": [
-      18.2,
-      3.0
-     ]
-    },
-    "ball": "RM"
-   },
-   "steps": [],
-   "origin": "eigen"
-  },
-  {
    "id": "jugo",
    "name": "Jugo",
    "call": "Jugo",
    "situation": "positionsangriff",
    "defense": "6:0",
    "field": "half",
-   "status": "leer",
-   "key": [],
-   "desc": "",
-   "updated": "2026-11-26",
+   "status": "fertig",
+   "key": [
+    "RM",
+    "RL",
+    "RR"
+   ],
+   "desc": "Leerkreuzung über die Mitte: RL passt auf RM, RM zieht weit nach links rüber (tauscht fast mit RL) und spielt rüber auf RR. RL läuft ohne Ball im großen Bogen hinter RM herum und kommt mit Volldampf auf den Mittelblock. Kurz davor bekommt er den Ball von RR und wirft über den Mittelblock. Links tauschen RM und RL, rechts RM und RR.",
+   "updated": "2026-12-13",
    "start": {
     "att": {
      "LA": [
@@ -546,10 +481,171 @@
       3.0
      ]
     },
-    "ball": "RM"
+    "ball": "RL"
    },
-   "steps": [],
-   "origin": "eigen"
+   "steps": [
+    {
+     "text": "RL passt auf RM.",
+     "pass": {
+      "to": "RM",
+      "at": 0.2
+     }
+    },
+    {
+     "text": "RM zieht mit Ball weit nach links rüber und tauscht fast die Position mit RL. Dabei passt er rüber auf RR. RL startet hinter RM in den großen Bogen.",
+     "moves": [
+      {
+       "who": "RM",
+       "to": [
+        5.8,
+        12.0
+       ],
+       "via": [
+        [
+         8.0,
+         12.8
+        ]
+       ]
+      },
+      {
+       "who": "RL",
+       "to": [
+        8.4,
+        14.8
+       ],
+       "via": [
+        [
+         4.6,
+         13.6
+        ],
+        [
+         6.0,
+         14.8
+        ]
+       ],
+       "wait": 0.25
+      }
+     ],
+     "pass": {
+      "to": "RR",
+      "at": 0.85
+     }
+    },
+    {
+     "text": "RL kommt mit Volldampf aus dem Bogen auf den Mittelblock. Kurz davor passt RR auf RL – RL wirft über den Mittelblock.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        10.2,
+        9.4
+       ],
+       "via": [
+        [
+         10.6,
+         13.4
+        ],
+        [
+         10.6,
+         11.4
+        ]
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        9.0,
+        7.5
+       ]
+      },
+      {
+       "who": "D4",
+       "to": [
+        11.0,
+        7.5
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RL",
+      "at": 0.55
+     },
+     "shot": {
+      "by": "RL",
+      "at": 0.9
+     }
+    }
+   ],
+   "origin": "eigen",
+   "variants": [
+    {
+     "id": "vjukl",
+     "label": "Mittelblock tritt raus: Pass an KL",
+     "from": 2,
+     "steps": [
+      {
+       "text": "RL kommt aus dem Bogen auf den Mittelblock und bekommt den Ball von RR. Beide Innenblöcke treten heraus.",
+       "moves": [
+        {
+         "who": "RL",
+         "to": [
+          10.2,
+          9.8
+         ],
+         "via": [
+          [
+           10.6,
+           13.4
+          ],
+          [
+           10.6,
+           11.6
+          ]
+         ]
+        },
+        {
+         "who": "D3",
+         "to": [
+          9.2,
+          8.2
+         ]
+        },
+        {
+         "who": "D4",
+         "to": [
+          11.2,
+          8.2
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RL",
+        "at": 0.6
+       }
+      },
+      {
+       "text": "RL spielt an den Kreis. KL dreht ab und wirft.",
+       "moves": [
+        {
+         "who": "KL",
+         "to": [
+          9.4,
+          6.6
+         ]
+        }
+       ],
+       "pass": {
+        "to": "KL",
+        "at": 0.3
+       },
+       "shot": {
+        "by": "KL",
+        "at": 0.8
+       }
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "huea",
@@ -558,10 +654,14 @@
    "situation": "positionsangriff",
    "defense": "6:0",
    "field": "half",
-   "status": "leer",
-   "key": [],
-   "desc": "",
-   "updated": "2026-11-26",
+   "status": "fertig",
+   "key": [
+    "RM",
+    "RR",
+    "RL"
+   ],
+   "desc": "RR stößt mit Ball zum Mittelblock und kreuzt mit RL. RR bindet den Mittelblock, RL bekommt den Ball hinter ihm und wirft aus dem Rückraum. RR läuft danach weiter auf die Rückraum-links-Position, RM bleibt als Ballverteiler stehen. Links wirft RL, rechts wirft RR.",
+   "updated": "2026-12-13",
    "start": {
     "att": {
      "LA": [
@@ -617,8 +717,132 @@
     },
     "ball": "RM"
    },
-   "steps": [],
-   "origin": "eigen"
+   "steps": [
+    {
+     "text": "RM passt auf RR und bleibt als Ballverteiler stehen.",
+     "pass": {
+      "to": "RR",
+      "at": 0.15
+     }
+    },
+    {
+     "text": "RR stößt mit Ball zum Mittelblock und bindet beide Innenblöcke. RL läuft hinter ihm in die Kreuzung.",
+     "moves": [
+      {
+       "who": "RR",
+       "to": [
+        11.6,
+        9.2
+       ],
+       "via": [
+        [
+         13.8,
+         10.4
+        ]
+       ]
+      },
+      {
+       "who": "D4",
+       "to": [
+        11.5,
+        7.9
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        9.6,
+        7.6
+       ]
+      },
+      {
+       "who": "RL",
+       "to": [
+        12.8,
+        10.8
+       ],
+       "via": [
+        [
+         8.2,
+         11.9
+        ],
+        [
+         10.8,
+         11.6
+        ]
+       ],
+       "wait": 0.1
+      }
+     ]
+    },
+    {
+     "text": "RR passt in der Kreuzung auf RL und marschiert weiter durch auf die Rückraum-links-Position. RL wirft aus dem Rückraum.",
+     "pass": {
+      "to": "RL",
+      "at": 0.15
+     },
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        13.2,
+        10.1
+       ]
+      },
+      {
+       "who": "RR",
+       "to": [
+        4.6,
+        11.4
+       ],
+       "via": [
+        [
+         8.4,
+         10.4
+        ]
+       ],
+       "wait": 0.2
+      }
+     ],
+     "shot": {
+      "by": "RL",
+      "at": 0.75
+     }
+    }
+   ],
+   "origin": "eigen",
+   "variants": [
+    {
+     "id": "vhurr",
+     "label": "Mittelblock lässt RR durch: RR wirft",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Bleibt der Mittelblock bei RL, zieht RR selbst durch und wirft.",
+       "moves": [
+        {
+         "who": "RR",
+         "to": [
+          11.0,
+          8.4
+         ]
+        },
+        {
+         "who": "D4",
+         "to": [
+          12.6,
+          7.4
+         ]
+        }
+       ],
+       "shot": {
+        "by": "RR",
+        "at": 0.65
+       }
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "eins",
@@ -627,10 +851,15 @@
    "situation": "positionsangriff",
    "defense": "6:0",
    "field": "half",
-   "status": "leer",
-   "key": [],
-   "desc": "",
-   "updated": "2026-11-26",
+   "status": "fertig",
+   "key": [
+    "RM",
+    "LA",
+    "RL",
+    "RR"
+   ],
+   "desc": "RM stößt mit Ball auf den Halbverteidiger und kreuzt mit LA. LA läuft mit Ball Richtung Mitte und spielt auf RR, RL läuft hinter LA hinterher und bekommt den Ball von RR. LA läuft danach weiter in die Lücke 2/3 rechts. RL wirft oder spielt an den Kreis. RM zieht sich in den Rückraum links zurück. Links holt RM den LA, rechts den RA.",
+   "updated": "2026-12-13",
    "start": {
     "att": {
      "LA": [
@@ -686,8 +915,222 @@
     },
     "ball": "RM"
    },
-   "steps": [],
-   "origin": "eigen"
+   "steps": [
+    {
+     "text": "RM stößt mit Ball auf den Halbverteidiger (2 links). LA löst sich aus der Ecke.",
+     "moves": [
+      {
+       "who": "RM",
+       "to": [
+        6.6,
+        9.6
+       ],
+       "via": [
+        [
+         8.6,
+         11.6
+        ]
+       ]
+      },
+      {
+       "who": "D2",
+       "to": [
+        5.4,
+        7.4
+       ]
+      },
+      {
+       "who": "LA",
+       "to": [
+        2.4,
+        7.4
+       ],
+       "via": [
+        [
+         1.6,
+         4.6
+        ]
+       ],
+       "wait": 0.3
+      }
+     ]
+    },
+    {
+     "text": "Kreuzung: RM zieht weiter nach außen, LA läuft hinter ihm Richtung Mitte und bekommt den Ball. RL startet hinter LA.",
+     "moves": [
+      {
+       "who": "RM",
+       "to": [
+        4.4,
+        8.2
+       ]
+      },
+      {
+       "who": "LA",
+       "to": [
+        7.4,
+        10.2
+       ],
+       "via": [
+        [
+         3.8,
+         9.6
+        ]
+       ]
+      },
+      {
+       "who": "RL",
+       "to": [
+        5.6,
+        12.2
+       ],
+       "wait": 0.3
+      }
+     ],
+     "pass": {
+      "to": "LA",
+      "at": 0.5
+     }
+    },
+    {
+     "text": "LA läuft mit Ball Richtung Mitte und passt auf RR. RL läuft hinter LA hinterher, RM zieht sich in den Rückraum links zurück.",
+     "moves": [
+      {
+       "who": "LA",
+       "to": [
+        9.2,
+        10.4
+       ]
+      },
+      {
+       "who": "RR",
+       "to": [
+        13.8,
+        11.0
+       ]
+      },
+      {
+       "who": "RL",
+       "to": [
+        7.6,
+        11.4
+       ],
+       "wait": 0.1
+      },
+      {
+       "who": "RM",
+       "to": [
+        4.4,
+        12.0
+       ],
+       "wait": 0.2
+      }
+     ],
+     "pass": {
+      "to": "RR",
+      "at": 0.6
+     }
+    },
+    {
+     "text": "RR passt auf RL. LA läuft weiter nach rechts in die Lücke zwischen 2 und 3 an den Zweier, mit Blick zur Mitte – auch er kann noch den Ball bekommen. RL wirft aus dem Rückraum.",
+     "moves": [
+      {
+       "who": "LA",
+       "to": [
+        13.4,
+        7.8
+       ],
+       "via": [
+        [
+         11.4,
+         9.0
+        ]
+       ]
+      },
+      {
+       "who": "RL",
+       "to": [
+        7.8,
+        10.2
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RL",
+      "at": 0.15
+     },
+     "shot": {
+      "by": "RL",
+      "at": 0.8
+     }
+    }
+   ],
+   "origin": "eigen",
+   "variants": [
+    {
+     "id": "veikl",
+     "label": "Innenblock tritt raus: Pass an KL",
+     "from": 3,
+     "steps": [
+      {
+       "text": "RR passt auf RL. Der Innenblock tritt auf RL heraus.",
+       "moves": [
+        {
+         "who": "LA",
+         "to": [
+          13.4,
+          7.8
+         ],
+         "via": [
+          [
+           11.4,
+           9.0
+          ]
+         ]
+        },
+        {
+         "who": "RL",
+         "to": [
+          7.8,
+          10.2
+         ]
+        },
+        {
+         "who": "D3",
+         "to": [
+          8.0,
+          8.0
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RL",
+        "at": 0.15
+       }
+      },
+      {
+       "text": "RL spielt an den Kreis. KL dreht ab und wirft.",
+       "moves": [
+        {
+         "who": "KL",
+         "to": [
+          9.0,
+          6.7
+         ]
+        }
+       ],
+       "pass": {
+        "to": "KL",
+        "at": 0.3
+       },
+       "shot": {
+        "by": "KL",
+        "at": 0.8
+       }
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "zwei",
@@ -696,10 +1139,15 @@
    "situation": "positionsangriff",
    "defense": "6:0",
    "field": "half",
-   "status": "leer",
-   "key": [],
-   "desc": "",
-   "updated": "2026-11-26",
+   "status": "fertig",
+   "key": [
+    "RL",
+    "LA",
+    "RM",
+    "RR"
+   ],
+   "desc": "Wie Eins, aber RL holt den Außen: RL stößt mit Ball und kreuzt mit LA. LA läuft mit Ball Richtung Mittelblock und spielt auf RR, RR passt auf RM, der wirft. LA läuft weiter in die Lücke 2/3 rechts. RL geht zurück auf seine Rückraum-links-Position. Links holt RL den LA, rechts holt RR den RA.",
+   "updated": "2026-12-13",
    "start": {
     "att": {
      "LA": [
@@ -755,8 +1203,213 @@
     },
     "ball": "RM"
    },
-   "steps": [],
-   "origin": "eigen"
+   "steps": [
+    {
+     "text": "RM passt auf RL. LA löst sich aus der Ecke.",
+     "pass": {
+      "to": "RL",
+      "at": 0.15
+     },
+     "moves": [
+      {
+       "who": "LA",
+       "to": [
+        2.2,
+        6.4
+       ],
+       "via": [
+        [
+         1.5,
+         4.0
+        ]
+       ],
+       "wait": 0.3
+      }
+     ]
+    },
+    {
+     "text": "RL stößt mit Ball nach außen und kreuzt mit LA. LA läuft hinter ihm durch und bekommt den Ball.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        3.0,
+        8.6
+       ]
+      },
+      {
+       "who": "D2",
+       "to": [
+        4.0,
+        7.0
+       ]
+      },
+      {
+       "who": "LA",
+       "to": [
+        5.8,
+        10.6
+       ],
+       "via": [
+        [
+         3.2,
+         10.2
+        ]
+       ]
+      }
+     ],
+     "pass": {
+      "to": "LA",
+      "at": 0.5
+     }
+    },
+    {
+     "text": "LA läuft mit Ball Richtung Mittelblock und passt auf RR. RL geht zurück auf seine Rückraum-links-Position, RM macht sich bereit.",
+     "moves": [
+      {
+       "who": "LA",
+       "to": [
+        8.2,
+        9.6
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        8.4,
+        7.8
+       ]
+      },
+      {
+       "who": "RR",
+       "to": [
+        13.6,
+        10.8
+       ]
+      },
+      {
+       "who": "RM",
+       "to": [
+        11.0,
+        12.4
+       ]
+      },
+      {
+       "who": "RL",
+       "to": [
+        4.6,
+        11.4
+       ],
+       "wait": 0.2
+      }
+     ],
+     "pass": {
+      "to": "RR",
+      "at": 0.65
+     }
+    },
+    {
+     "text": "RR passt auf RM. LA läuft weiter in die Lücke zwischen 2 und 3 rechts an den Zweier, mit Blick zur Mitte. RM stößt und wirft.",
+     "moves": [
+      {
+       "who": "RM",
+       "to": [
+        10.8,
+        10.2
+       ],
+       "wait": 0.1
+      },
+      {
+       "who": "LA",
+       "to": [
+        13.4,
+        7.8
+       ],
+       "via": [
+        [
+         10.2,
+         8.4
+        ]
+       ]
+      }
+     ],
+     "pass": {
+      "to": "RM",
+      "at": 0.15
+     },
+     "shot": {
+      "by": "RM",
+      "at": 0.8
+     }
+    }
+   ],
+   "origin": "eigen",
+   "variants": [
+    {
+     "id": "vzwkl",
+     "label": "Mittelblock rückt raus: Pass an KL",
+     "from": 3,
+     "steps": [
+      {
+       "text": "RR passt auf RM. Der Innenblock rechts tritt auf RM heraus.",
+       "moves": [
+        {
+         "who": "RM",
+         "to": [
+          10.8,
+          10.2
+         ],
+         "wait": 0.1
+        },
+        {
+         "who": "LA",
+         "to": [
+          13.4,
+          7.8
+         ],
+         "via": [
+          [
+           10.2,
+           8.4
+          ]
+         ]
+        },
+        {
+         "who": "D4",
+         "to": [
+          11.2,
+          8.2
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RM",
+        "at": 0.15
+       }
+      },
+      {
+       "text": "RM spielt an den Kreis. KL dreht ab und wirft.",
+       "moves": [
+        {
+         "who": "KL",
+         "to": [
+          10.6,
+          6.6
+         ]
+        }
+       ],
+       "pass": {
+        "to": "KL",
+        "at": 0.3
+       },
+       "shot": {
+        "by": "KL",
+        "at": 0.8
+       }
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "kreisel",
@@ -1139,10 +1792,15 @@
    "situation": "positionsangriff",
    "defense": "6:0",
    "field": "half",
-   "status": "leer",
-   "key": [],
-   "desc": "",
-   "updated": "2026-11-26",
+   "status": "fertig",
+   "key": [
+    "KL",
+    "RM",
+    "RL",
+    "LA"
+   ],
+   "desc": "Erzeugt eine 3-gegen-2-Überzahl auf der linken Seite. KL steht in der ersten Lücke (zwischen 1 und 2). RM läuft hinter RL herum, links an ihm vorbei auf die erste Lücke, KL sperrt den Halbverteidiger. RM bekommt den Ball von LA – oder per Aufpreller von RL, wenn der Außenverteidiger eng an LA steht. Danach 3 gegen 2 mit KL, RM und LA. LA muss schnell zurück in seine Ecke. Links wird hauptsächlich gespielt.",
+   "updated": "2026-12-13",
    "start": {
     "att": {
      "LA": [
@@ -1166,8 +1824,8 @@
       1.6
      ],
      "KL": [
-      10,
-      7.5
+      3.2,
+      4.9
      ]
     },
     "def": {
@@ -1198,8 +1856,360 @@
     },
     "ball": "RM"
    },
-   "steps": [],
-   "origin": "eigen"
+   "steps": [
+    {
+     "text": "KL steht in der ersten Lücke zwischen 1 und 2. RM passt auf RL und startet hinter RL herum.",
+     "pass": {
+      "to": "RL",
+      "at": 0.15
+     },
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        5.0,
+        10.8
+       ]
+      },
+      {
+       "who": "RM",
+       "to": [
+        5.4,
+        13.0
+       ],
+       "via": [
+        [
+         7.8,
+         13.6
+        ]
+       ],
+       "wait": 0.2
+      }
+     ]
+    },
+    {
+     "text": "RL passt auf LA. RM läuft links an RL vorbei auf die erste Lücke, KL sperrt den Halbverteidiger (2 links) an dessen linker Seite.",
+     "pass": {
+      "to": "LA",
+      "at": 0.2
+     },
+     "moves": [
+      {
+       "who": "LA",
+       "to": [
+        1.1,
+        2.8
+       ]
+      },
+      {
+       "who": "D1",
+       "to": [
+        1.9,
+        3.6
+       ]
+      },
+      {
+       "who": "RM",
+       "to": [
+        3.4,
+        8.4
+       ],
+       "via": [
+        [
+         3.5,
+         11.8
+        ]
+       ]
+      },
+      {
+       "who": "KL",
+       "to": [
+        4.4,
+        5.1
+       ]
+      }
+     ],
+     "screens": [
+      "KL"
+     ]
+    },
+    {
+     "text": "LA passt auf RM und läuft sofort zurück in die Ecke. RM bricht durch die erste Lücke und wirft – 3 gegen 2.",
+     "pass": {
+      "to": "RM",
+      "at": 0.15
+     },
+     "moves": [
+      {
+       "who": "LA",
+       "to": [
+        0.8,
+        1.2
+       ]
+      },
+      {
+       "who": "RM",
+       "to": [
+        2.7,
+        6.2
+       ]
+      }
+     ],
+     "shot": {
+      "by": "RM",
+      "at": 0.8
+     }
+    }
+   ],
+   "origin": "eigen",
+   "variants": [
+    {
+     "id": "vscauf",
+     "label": "Außenverteidiger eng an LA: Aufpreller auf RM",
+     "from": 1,
+     "steps": [
+      {
+       "text": "Steht der Außenverteidiger eng an LA, spielt RL einen Aufpreller-Pass direkt auf RM, der links an ihm vorbeiläuft. KL sperrt den Halbverteidiger.",
+       "moves": [
+        {
+         "who": "D1",
+         "to": [
+          1.5,
+          2.6
+         ]
+        },
+        {
+         "who": "RM",
+         "to": [
+          3.4,
+          8.4
+         ],
+         "via": [
+          [
+           3.5,
+           11.8
+          ]
+         ]
+        },
+        {
+         "who": "KL",
+         "to": [
+          4.4,
+          5.1
+         ]
+        }
+       ],
+       "screens": [
+        "KL"
+       ],
+       "pass": {
+        "to": "RM",
+        "at": 0.7
+       }
+      },
+      {
+       "text": "RM bricht durch die erste Lücke und wirft.",
+       "moves": [
+        {
+         "who": "RM",
+         "to": [
+          2.7,
+          6.2
+         ]
+        }
+       ],
+       "shot": {
+        "by": "RM",
+        "at": 0.7
+       }
+      }
+     ]
+    },
+    {
+     "id": "vscla",
+     "label": "Außen hilft aus: Pass auf LA",
+     "from": 2,
+     "steps": [
+      {
+       "text": "LA passt auf RM und läuft zurück in die Ecke. RM bricht durch, der Außenverteidiger geht auf ihn.",
+       "pass": {
+        "to": "RM",
+        "at": 0.15
+       },
+       "moves": [
+        {
+         "who": "LA",
+         "to": [
+          0.8,
+          1.2
+         ]
+        },
+        {
+         "who": "RM",
+         "to": [
+          3.1,
+          6.4
+         ]
+        },
+        {
+         "who": "D1",
+         "to": [
+          2.4,
+          4.4
+         ]
+        }
+       ]
+      },
+      {
+       "text": "RM spielt auf LA in der Ecke. LA wirft.",
+       "pass": {
+        "to": "LA",
+        "at": 0.25
+       },
+       "shot": {
+        "by": "LA",
+        "at": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "id": "vsckl",
+     "label": "Halb löst die Sperre: Pass an KL",
+     "from": 2,
+     "steps": [
+      {
+       "text": "LA passt auf RM und läuft zurück. Der Halbverteidiger löst sich von KL und geht auf RM.",
+       "pass": {
+        "to": "RM",
+        "at": 0.15
+       },
+       "moves": [
+        {
+         "who": "LA",
+         "to": [
+          0.8,
+          1.2
+         ]
+        },
+        {
+         "who": "RM",
+         "to": [
+          3.2,
+          6.6
+         ]
+        },
+        {
+         "who": "D2",
+         "to": [
+          3.9,
+          6.6
+         ]
+        }
+       ]
+      },
+      {
+       "text": "RM spielt an den Kreis. KL dreht zum Tor ab und wirft.",
+       "moves": [
+        {
+         "who": "KL",
+         "to": [
+          4.6,
+          5.0
+         ]
+        }
+       ],
+       "pass": {
+        "to": "KL",
+        "at": 0.3
+       },
+       "shot": {
+        "by": "KL",
+        "at": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "id": "vscrr",
+     "label": "Links zu: weiter nach rechts",
+     "from": 2,
+     "steps": [
+      {
+       "text": "LA passt auf RM. Links ist dicht – RM spielt den Ball weiter nach rechts.",
+       "pass": {
+        "to": "RM",
+        "at": 0.15
+       },
+       "moves": [
+        {
+         "who": "LA",
+         "to": [
+          0.8,
+          1.2
+         ]
+        },
+        {
+         "who": "RM",
+         "to": [
+          3.6,
+          8.0
+         ]
+        },
+        {
+         "who": "D1",
+         "to": [
+          2.4,
+          4.6
+         ]
+        },
+        {
+         "who": "D2",
+         "to": [
+          3.9,
+          6.6
+         ]
+        },
+        {
+         "who": "RR",
+         "to": [
+          13.4,
+          10.6
+         ]
+        }
+       ]
+      },
+      {
+       "text": "RR bekommt den Ball und stößt in die Lücke zwischen 2 und 3 rechts, die sich durch die Verschiebung geöffnet hat. RR wirft.",
+       "pass": {
+        "to": "RR",
+        "at": 0.2
+       },
+       "moves": [
+        {
+         "who": "RR",
+         "to": [
+          13.4,
+          9.0
+         ],
+         "wait": 0.2
+        },
+        {
+         "who": "D4",
+         "to": [
+          11.0,
+          7.2
+         ]
+        }
+       ],
+       "shot": {
+        "by": "RR",
+        "at": 0.85
+       }
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "schnelle-mitte",
@@ -1208,10 +2218,14 @@
    "situation": "schnelle-mitte",
    "defense": "6:0",
    "field": "full",
-   "status": "leer",
-   "key": [],
-   "desc": "",
-   "updated": "2026-11-26",
+   "status": "fertig",
+   "key": [
+    "RM",
+    "RL",
+    "RR"
+   ],
+   "desc": "Klassische schnelle Mitte: Anwurf auf den Rückraum, der Vollgas durchgeht, bevor die Abwehr steht. Der andere Rückraum kreuzt. Wer zuerst vorne ist, bekommt den Ball – links RL, rechts RR.",
+   "updated": "2026-12-13",
    "start": {
     "att": {
      "LA": [
@@ -1267,8 +2281,305 @@
     },
     "ball": "RM"
    },
-   "steps": [],
-   "origin": "eigen"
+   "steps": [
+    {
+     "text": "Anwurf: RM passt auf RL. Alle starten nach vorne, die Abwehr läuft zurück.",
+     "pass": {
+      "to": "RL",
+      "at": 0.15
+     },
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        7.0,
+        18.4
+       ]
+      },
+      {
+       "who": "RR",
+       "to": [
+        13.2,
+        18.0
+       ]
+      },
+      {
+       "who": "LA",
+       "to": [
+        1.6,
+        12.0
+       ]
+      },
+      {
+       "who": "RA",
+       "to": [
+        18.4,
+        12.0
+       ]
+      },
+      {
+       "who": "KL",
+       "to": [
+        10.2,
+        13.0
+       ]
+      },
+      {
+       "who": "RM",
+       "to": [
+        10,
+        19.0
+       ]
+      },
+      {
+       "who": "D1",
+       "to": [
+        2.0,
+        6.0
+       ]
+      },
+      {
+       "who": "D2",
+       "to": [
+        5.0,
+        10.0
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        8.6,
+        8.6
+       ]
+      },
+      {
+       "who": "D4",
+       "to": [
+        12.2,
+        11.0
+       ]
+      },
+      {
+       "who": "D5",
+       "to": [
+        15.0,
+        8.0
+       ]
+      },
+      {
+       "who": "D6",
+       "to": [
+        17.6,
+        7.0
+       ]
+      }
+     ]
+    },
+    {
+     "text": "RL geht mit Ball Vollgas durch. RR kreuzt hinter ihm. Außen und Kreis laufen auf ihre Positionen.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        9.0,
+        11.4
+       ]
+      },
+      {
+       "who": "RR",
+       "to": [
+        8.4,
+        13.4
+       ],
+       "via": [
+        [
+         11.4,
+         15.0
+        ]
+       ],
+       "wait": 0.3
+      },
+      {
+       "who": "LA",
+       "to": [
+        1.3,
+        2.0
+       ]
+      },
+      {
+       "who": "RA",
+       "to": [
+        18.7,
+        2.0
+       ]
+      },
+      {
+       "who": "KL",
+       "to": [
+        10.0,
+        7.6
+       ]
+      },
+      {
+       "who": "RM",
+       "to": [
+        10,
+        16.6
+       ]
+      },
+      {
+       "who": "D1",
+       "to": [
+        1.8,
+        3.0
+       ]
+      },
+      {
+       "who": "D2",
+       "to": [
+        4.7,
+        6.1
+       ]
+      },
+      {
+       "who": "D3",
+       "to": [
+        8.3,
+        6.8
+       ]
+      },
+      {
+       "who": "D4",
+       "to": [
+        12.0,
+        8.8
+       ]
+      },
+      {
+       "who": "D5",
+       "to": [
+        15.3,
+        6.1
+       ]
+      },
+      {
+       "who": "D6",
+       "to": [
+        18.2,
+        3.0
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Die Abwehr steht noch nicht – RL zieht durch die Lücke zwischen den Innenblöcken und wirft.",
+     "moves": [
+      {
+       "who": "RL",
+       "to": [
+        10.4,
+        9.0
+       ]
+      },
+      {
+       "who": "D4",
+       "to": [
+        11.6,
+        7.8
+       ]
+      }
+     ],
+     "shot": {
+      "by": "RL",
+      "at": 0.7
+     }
+    }
+   ],
+   "origin": "eigen",
+   "variants": [
+    {
+     "id": "vsmrr",
+     "label": "Innenblock kommt raus: Kreuzung, RR wirft",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Tritt der Innenblock auf RL heraus, passt RL in der Kreuzung auf RR. RR wirft.",
+       "moves": [
+        {
+         "who": "D3",
+         "to": [
+          8.8,
+          9.4
+         ]
+        },
+        {
+         "who": "RR",
+         "to": [
+          7.6,
+          10.6
+         ]
+        }
+       ],
+       "pass": {
+        "to": "RR",
+        "at": 0.2
+       },
+       "shot": {
+        "by": "RR",
+        "at": 0.8
+       }
+      }
+     ]
+    },
+    {
+     "id": "vsmkl",
+     "label": "Innenblöcke auf RL: Pass an KL",
+     "from": 2,
+     "steps": [
+      {
+       "text": "Gehen beide Innenblöcke auf RL, spielt er an den Kreis. KL wirft.",
+       "moves": [
+        {
+         "who": "RL",
+         "to": [
+          10.0,
+          9.8
+         ]
+        },
+        {
+         "who": "D3",
+         "to": [
+          9.2,
+          8.6
+         ]
+        },
+        {
+         "who": "D4",
+         "to": [
+          11.4,
+          8.4
+         ]
+        },
+        {
+         "who": "KL",
+         "to": [
+          10.4,
+          6.8
+         ]
+        }
+       ],
+       "pass": {
+        "to": "KL",
+        "at": 0.35
+       },
+       "shot": {
+        "by": "KL",
+        "at": 0.8
+       }
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "kiel-vier-rueckraum",
